@@ -21,5 +21,3 @@
 
 **8. Provide Configuration Values**
    - If configuration values are required in the HTML or JavaScript component, provide them in the `Model/Ui/ConfigProvider.php` class. These values can then be accessed as `window.checkoutConfig` in the JavaScript component for dynamic behavior.
-
-By following these steps, you can seamlessly integrate a new synchronous payment method into your Magento 2 platform.
