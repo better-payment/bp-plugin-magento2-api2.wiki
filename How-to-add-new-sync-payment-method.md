@@ -1,8 +1,25 @@
-1. Add payment method configuration to `etc/config.xml`
-2. Add payment method facade dependency tree configuration to `etc/di.xml`
-3. Add payment method keys to `Util/PaymentMethod.php`
-4. Add payment method js component in `view/frontend/web/js/view/payment/method-renderer` folder, with corresponding file name. This is where you can add custom logic for specific payment method.
-5. Add payment method (register) to payment method renderer list in `view/frontend/web/js/view/payment/betterpayment-payments.js`.
-6. Add payment method checkout layout xml configuration to `view/frontend/layout/checkout_index_index.xml` file with `isBillingAddressRequired` flag turned on.
-7. If exists, include payment method specific html in `view/frontend/web/template/payment/default.html` via _ko_ template.
-8. If configuration value needed in html/js component, you need to provide it in `Model/Ui/ConfigProvider.php` class to utilize as `window.checkoutConfig` value in js component.
+**1. Add Payment Method Configuration to `etc/config.xml`**
+   - Define the configuration settings for the new payment method in the `etc/config.xml` file. This includes any specific parameters or options required for the payment method.
+
+**2. Add Payment Method Facade Dependency Tree Configuration to `etc/di.xml`**
+   - Configure the dependency injection for the payment method facade in the `etc/di.xml` file. This ensures that necessary dependencies are injected properly for the payment method to function correctly.
+
+**3. Add Payment Method Keys to `Util/PaymentMethod.php`**
+   - Update the `Util/PaymentMethod.php` file to include the necessary keys (internal magento key and payment gateway payment method key) related to the new payment method. This ensures that the payment method is recognized and handled appropriately within the system.
+
+**4. Add Payment Method JS Component**
+   - Create a new JavaScript component in the `view/frontend/web/js/view/payment/method-renderer` folder with the corresponding file name for the new payment method. This file will contain custom logic specific to the payment method.
+
+**5. Register Payment Method**
+   - Register the new payment method in the payment method renderer list within `view/frontend/web/js/view/payment/betterpayment-payments.js`. This step ensures that the payment method is properly recognized and displayed during checkout.
+
+**6. Configure Payment Method Checkout Layout XML**
+   - Add configuration for the new payment method in the checkout layout XML file (`view/frontend/layout/checkout_index_index.xml`). Set the `isBillingAddressRequired` flag to ensure the correct handling of billing address information during checkout.
+
+**7. Include Payment Method Specific HTML**
+   - If necessary, include payment method-specific HTML components (e.g., additional form fields, agreement checkboxes) in `view/frontend/web/template/payment/default.html` using Knockout.js templates.
+
+**8. Provide Configuration Values**
+   - If configuration values are required in the HTML or JavaScript component, provide them in the `Model/Ui/ConfigProvider.php` class. These values can then be accessed as `window.checkoutConfig` in the JavaScript component for dynamic behavior.
+
+By following these steps, you can seamlessly integrate a new synchronous payment method into your Magento 2 platform.
