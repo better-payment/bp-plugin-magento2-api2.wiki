@@ -28,7 +28,7 @@ Better Payment Magento Plugin
 - [Paydirekt](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Paydirekt)
 - [Giropay](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Giropay)
 - [Sofort](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Sofort)
-- [Request to Pay](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Sofort)
+- [Request to Pay](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Request-to-pay)
 - [Additional Payment Methods](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Additional-payment-methods)
 
 ## Payment Actions
