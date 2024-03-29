@@ -1,6 +1,6 @@
 ## Configuration
 
-Make sure the plugin is installed, payment method is enabled in Stores-->Sales-->Payment Methods.
+Make sure the plugin is installed and the payment method is enabled in Stores-->Sales-->Payment Methods.
 
 Collection of DOB or Gender should be enabled, if risk checks are enabled for this payment method in your Better Payment dashboard and requires these fields.
 
