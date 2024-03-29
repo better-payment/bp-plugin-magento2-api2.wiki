@@ -12,4 +12,4 @@ This payment method should work without any considerations.
 
 ## Test data
 
-Look up the bank on the first payment page by typing in "Demo". Use any numbers for account and pin codes.
+You can choose DEMO Bank after being redirected to the payment page hosted by Sofort.
