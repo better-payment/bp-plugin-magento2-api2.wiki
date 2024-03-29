@@ -1,6 +1,6 @@
 ## Configuration
 
-Make sure the plugin is installed, payment method is enabled in Stores-->Sales-->Payment Methods.
+Make sure the plugin is installed and the payment method is enabled in Stores-->Sales-->Payment Methods.
 
 ## Payment Flow
 
