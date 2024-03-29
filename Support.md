@@ -1,0 +1,1 @@
+You can either mail helpdesk@betterpayment.de, open an issue in [our issue board](https://github.com/better-payment/bp-plugin-magento2-api2/issues).
