@@ -9,7 +9,8 @@ Better Payment Magento Plugin
 
 ## Installation
 
-- [Github Releases](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Github-releases)
+- [Install using composer(recommended)](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Using-composer-recommended)
+- [Install from ZIP file from Github Releases](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Using-github-releases-alternative)
 
 ## Configuration
 
