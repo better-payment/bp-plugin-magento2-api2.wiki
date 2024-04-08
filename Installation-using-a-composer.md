@@ -21,7 +21,7 @@ You can do this via SSH. Once you're logged in, navigate to your Magento 2 root 
 ### Step 3: Install Module
 Once you have accessed to Magento 2 instance, run the following command in your Magento 2 root directory:
 ```bash
-composer require betterpayment/bp-plugin-magento2-api2
+composer require better-payment/bp-plugin-magento2-api2
 ```
 
 ### Step 4: Enable Module
