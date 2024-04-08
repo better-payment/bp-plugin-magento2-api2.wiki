@@ -21,7 +21,7 @@ You can do this via SSH. Once you're logged in, navigate to your Magento 2 root 
 `cd /path/to/your/magento2`
 
 ### Step 3: Download the Magento 2 Module
-First, you need to download the Magento 2 module from https://github.com/better-payment/bp-plugin-magento2-api2/releases. The module should be in a ZIP file format.
+You need to download the Magento 2 module from https://github.com/better-payment/bp-plugin-magento2-api2/releases. The module should be in a ZIP file format.
 
 ### Step 4: Extract the ZIP File
 Once you have downloaded the ZIP file, extract it. The extracted folder should contain the module files.
