@@ -1,4 +1,4 @@
-Once you have activated the plugin, it is time for configuration. To access the plugin's configuration options, simply navigate to "Stores-->Sales-->Better Payment".
+Once you have activated the plugin, it is time for configuration. To access the plugin's configuration options, simply navigate to "Stores--Configuration-->Sales-->Better Payment".
 
 Here, you can find the base configuration for the plugin.
 
