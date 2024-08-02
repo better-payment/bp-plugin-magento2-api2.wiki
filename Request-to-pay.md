@@ -1,6 +1,6 @@
 ## Configuration
 
-Make sure the plugin is installed, payment method is added to your sales channels and is activated in your Better Payment dashboard.
+Make sure the plugin is installed and the payment method is enabled in Stores-->Sales-->Payment Methods.
 
 ## Payment Flow
 
@@ -13,3 +13,4 @@ This payment method should work without any considerations.
 ## Test Data
 
 Look up the bank on the first payment page by typing in "Demo". Use any numbers for account and pin codes.
+

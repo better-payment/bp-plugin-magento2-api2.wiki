@@ -30,6 +30,7 @@ Better Payment Magento Plugin
 - [Giropay](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Giropay)
 - [Sofort](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Sofort)
 - [Request to Pay](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Request-to-pay)
+- [Aiia](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Aiia)
 - [Additional Payment Methods](https://github.com/better-payment/bp-plugin-magento2-api2/wiki/Additional-payment-methods)
 
 ## Payment Actions
