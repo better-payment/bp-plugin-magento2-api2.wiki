@@ -1,3 +1,5 @@
+## How to add new payment method
+
 **1. Add Payment Method Configuration to `etc/config.xml`**
    - Define the configuration settings for the new payment method in the `etc/config.xml` file. This includes any specific parameters or options required for the payment method.
 
