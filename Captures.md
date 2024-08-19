@@ -1,3 +1,3 @@
-Captures are not yet supported in the plugin version 1.0.0, however, is in development and will be released soon.
+Captures are supported since plugin version 1.2.0. If you have an older version, please, update to be able to capture the Invoice transactions directly from the plugin.
 
-In the meantime, you can capture transactions by logging in to your gateway dashboard and navigate to transaction's page, where you can find the capture button where it's supported.
+You can also capture any transaction by loggig in to the payment gateway dashboard.
